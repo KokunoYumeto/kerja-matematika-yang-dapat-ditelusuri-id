@@ -681,8 +681,7 @@ Prosa berbahasa Indonesia, kontrak pembaca, arsitektur eksposisi, kamus notasi,
 penyajian lemma dan teorema ketakterhinggaan bilangan prima, pembuktian, contoh $31$, contoh
 tandingan $30031$, model jumlah geometri, paket polinom sintetis, latihan,
 panduan jawaban, tugas penyelesaian, dan rubrik pada unit ini merupakan materi
-asli O017 oleh kontributor O017, 2026, dan dilisensikan di bawah
-[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+asli O017 oleh kontributor O017, 2026, dan didedikasikan ke domain publik dengan [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
 
 Teorema ketakterhinggaan bilangan prima, lemma keberadaan pembagi prima, identitas
 jumlah geometri, dan teorema keberadaan akar real bagi polinom berderajat
@@ -713,5 +712,4 @@ tetapi tidak diberi kredit atas materi yang tidak dipakai di sini.
 
 The Turing Way Community, penulis donor lain, penerbit, dan afiliasi mereka
 **tidak mendukung, mengesahkan, atau mensponsori** O017. Setiap sumber beku
-tetap tunduk pada lisensinya sendiri. Lisensi CC BY-SA 4.0 untuk materi asli
-O017 tidak mengganti atau melisensikan ulang komponen donor.
+tetap tunduk pada lisensinya sendiri. Dedikasi CC0 untuk materi asli O017 tidak mengganti atau melisensikan ulang komponen donor.

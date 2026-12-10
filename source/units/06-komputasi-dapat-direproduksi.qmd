@@ -720,8 +720,7 @@ matematika**, bukan kursus perangkat lunak kedua.
 Prosa berbahasa Indonesia, tangga klaim, tabel status bukti, kontrak paket,
 kasus matematika Cassini, pembuktian induksi, kasus polinom prima, matriks
 falsifikasi, latihan, panduan jawaban, tugas penyelesaian, dan rubrik pada unit
-ini merupakan materi asli O017 oleh kontributor O017, 2026, dan dilisensikan
-di bawah [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+ini merupakan materi asli O017 oleh kontributor O017, 2026, dan didedikasikan ke domain publik dengan [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
 Tidak ada kutipan, gambar, tangkapan layar, latihan, atau prosa donor yang
 disalin.
 
@@ -752,12 +751,9 @@ Prosa donor tersebut berlisensi
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Tidak ada kode,
 aktivitas eksternal, atau contoh donor yang disalin.
 
-[`u06_recurrence_witness.py`](../code/u06_recurrence_witness.py) adalah kode
-asli O017 dan tetap berada di bawah lisensi MIT sesuai kebijakan komponen
-paket. [`u06-expected-output.txt`](../code/u06-expected-output.txt) adalah data
+[`u06_recurrence_witness.py`](../code/u06_recurrence_witness.py) adalah kode asli O017 dan didedikasikan ke domain publik dengan CC0 1.0 sesuai kebijakan komponen paket. [`u06-expected-output.txt`](../code/u06-expected-output.txt) adalah data
 faktual hasil mesin dan didedikasikan sebagai CC0 sesuai kebijakan komponen.
-Lisensi CC BY-SA 4.0 untuk prosa unit tidak melisensikan ulang kedua komponen
-tersebut. Impor pustaka standar Python tidak menyalin kode donor ke paket.
+Impor pustaka standar Python tidak menyalin kode donor ke paket.
 
 Barisan Fibonacci, identitas Cassini, induksi matematika, dan faktorisasi
 $1681=41^2$ merupakan fakta matematika klasik; O017 tidak mengklaim

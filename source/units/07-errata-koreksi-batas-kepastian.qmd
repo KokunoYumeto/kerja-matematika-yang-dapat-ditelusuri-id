@@ -918,8 +918,7 @@ Seluruh prosa berbahasa Indonesia, taksonomi operasional, skala
 keparahan/keyakinan, protokol, templat, tabel, paket sintetis, kasus kerja,
 reproducer, pembuktian, draf erratum, latihan, panduan jawaban, tugas
 penyelesaian, dan rubrik pada unit ini merupakan materi asli O017 oleh
-kontributor O017, 2026, dan dilisensikan di bawah
-[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+kontributor O017, 2026, dan didedikasikan ke domain publik dengan [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
 
 Karakterisasi keterhubungan melalui fungsi kontinu yang tidak pernah bernilai nol, fakta bahwa
 citra kontinu ruang terhubung terhubung, Teorema Nilai Ekstrem, dan syarat
@@ -932,5 +931,5 @@ Paket `O017-U07-W01` dan `O017-U07-PKT-W01` bersifat sintetis dan hanya ada
 sebagai bahan lokal dalam unit ini. ID paket bukan DOI, identitas penerbit,
 atau bukti bahwa ada karya eksternal dengan judul tersebut. Tidak ada donor
 eksternal yang diadaptasi dalam Unit 7 dan tidak ada prosa donor yang disalin.
-Lisensi CC BY-SA 4.0 di atas berlaku pada materi asli O017; ia tidak mengubah
+Dedikasi CC0 di atas berlaku pada materi asli O017; ia tidak mengubah
 hak atas sumber lain yang mungkin dipakai pembaca dalam latihan mandiri.

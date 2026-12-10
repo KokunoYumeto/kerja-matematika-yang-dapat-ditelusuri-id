@@ -983,9 +983,8 @@ The original Indonesian prose, seminar-note schema, entry taxonomy, comment
 contract, report template, recommendation gates, response matrix, synthetic
 packages, worked cases, exercises, answer guidance, completion task, and
 rubric in this unit are original O017 material by the O017 contributors,
-2026, licensed under
-[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-This English translation retains that attribution and license.
+2026, dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+This English translation retains that attribution and dedication.
 
 The Intermediate Value Theorem, existence of a fixed point for a continuous
 function from $[0,1]$ to itself, the identity-map example, and the theorem
@@ -999,6 +998,5 @@ All objects prefixed **O017-U08-TALK**, **O017-U08-MS**, and
 **O017-U08-PKT** are synthetic and exist only as local materials for this
 unit. These IDs are not DOIs, publisher identities, or evidence of external
 works. No external donor is adapted, no external source is quoted, and no
-real communication has been sent. The CC BY-SA 4.0 license applies to this
-original O017 material; it does not change the rights in other works that
+real communication has been sent. The CC0 dedication applies to this original O017 material; it does not change the rights in other works that
 readers may later examine.

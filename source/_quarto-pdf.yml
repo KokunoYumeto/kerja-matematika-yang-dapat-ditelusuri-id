@@ -21,7 +21,6 @@ book:
     - name: KokunoYumeto
   date: "2026-08-24"
   date-format: iso
-  doi: "10.5281/zenodo.22073823"
   output-file: "kerja-matematika-yang-dapat-ditelusuri-id-2026.08.24"
   chapters:
     - index.qmd

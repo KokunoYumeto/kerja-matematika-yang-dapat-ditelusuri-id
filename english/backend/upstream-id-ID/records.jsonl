@@ -135,8 +135,8 @@
 {"entity_type":"relation","id":"O017-REL-064","predicate":"guided-by","schema":"o017-backend-record-v1","source":"O017-U01-X05","status":"active","target":"O017-U01-H05"}
 {"entity_type":"relation","id":"O017-REL-065","predicate":"guided-by","schema":"o017-backend-record-v1","source":"O017-U01-X06","status":"active","target":"O017-U01-H06"}
 {"copyright_year":2026,"entity_type":"rights","id":"O017-RIGHTS-GENERATED-DATA","license":"CC0 1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","licensor":"KokunoYumeto","schema":"o017-backend-record-v1"}
-{"copyright_year":2026,"entity_type":"rights","id":"O017-RIGHTS-ORIGINAL-CODE","license":"MIT","license_url":"https://opensource.org/license/mit/","licensor":"KokunoYumeto","schema":"o017-backend-record-v1"}
-{"copyright_year":2026,"entity_type":"rights","id":"O017-RIGHTS-ORIGINAL-TEXT","license":"CC BY-SA 4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","licensor":"KokunoYumeto","schema":"o017-backend-record-v1"}
+{"copyright_year":2026,"entity_type":"rights","id":"O017-RIGHTS-ORIGINAL-CODE","license":"CC0 1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","licensor":"KokunoYumeto","schema":"o017-backend-record-v1"}
+{"copyright_year":2026,"entity_type":"rights","id":"O017-RIGHTS-ORIGINAL-TEXT","license":"CC0 1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","licensor":"KokunoYumeto","schema":"o017-backend-record-v1"}
 {"entity_type":"rights","id":"O017-RIGHTS-PYRSE","license":"CC BY 4.0 prose; MIT code","license_url":"https://creativecommons.org/licenses/by/4.0/","licensor":"Irving, Hertweck, Johnston, Ostblom, Wickham, and Wilson","schema":"o017-backend-record-v1"}
 {"entity_type":"rights","id":"O017-RIGHTS-TTW","license":"CC BY 4.0 content; MIT infrastructure","license_url":"https://creativecommons.org/licenses/by/4.0/","licensor":"The Turing Way Community","schema":"o017-backend-record-v1"}
 {"entity_type":"source","id":"O017-SOURCE-ORIGINAL","role":"authored course source","schema":"o017-backend-record-v1","title":"Original O017 bridge material"}
@@ -1733,7 +1733,7 @@
 {"entity_type":"relation","evidence_kind":"component-rights","id":"O017-U09-REL-183","predicate":"applies-to","schema":"o017-backend-record-v1","source":"O017-U09-RIGHTS001","status":"active","target":"O017-U09-PACKET001"}
 {"entity_type":"relation","evidence_kind":"component-rights","id":"O017-U09-REL-184","predicate":"applies-to","schema":"o017-backend-record-v1","source":"O017-U09-RIGHTS001","status":"active","target":"O017-U09-PORTMAP001"}
 {"entity_type":"relation","evidence_kind":"component-rights","id":"O017-U09-REL-185","predicate":"applies-to","schema":"o017-backend-record-v1","source":"O017-U09-RIGHTS001","status":"active","target":"O017-U09-CAPSTONE001"}
-{"entity_type":"rights","html_fragment":"o017-u09-provenance","id":"O017-U09-RIGHTS001","license":"CC BY-SA 4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","schema":"o017-backend-record-v1","scope":"original synthetic Unit 9 text and components","unit":"O017-U09"}
+{"entity_type":"rights","html_fragment":"o017-u09-provenance","id":"O017-U09-RIGHTS001","license":"CC0 1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","schema":"o017-backend-record-v1","scope":"original synthetic Unit 9 text and components","unit":"O017-U09"}
 {"entity_type":"artifact","html_fragment":"o017-u09-rollback-withdrawal","id":"O017-U09-ROLLBACK001","schema":"o017-backend-record-v1","status":"local-recovery-protocol","unit":"O017-U09"}
 {"entity_type":"segment","html_fragment":"o017-u09-accessibility","id":"O017-U09-SEG-ACCESSIBILITY","schema":"o017-backend-record-v1","unit":"O017-U09"}
 {"entity_type":"segment","html_fragment":"o017-u09-before-after-validation","id":"O017-U09-SEG-BEFORE-AFTER","schema":"o017-backend-record-v1","unit":"O017-U09"}

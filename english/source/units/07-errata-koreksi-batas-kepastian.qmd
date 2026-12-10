@@ -945,8 +945,7 @@ All original Indonesian prose, the operational taxonomy, severity/confidence
 scales, protocols, templates, tables, synthetic packets, worked cases,
 reproducers, proofs, erratum drafts, exercises, answer guidance, completion
 task, and rubric in this unit are original O017 material by the O017
-contributors, 2026, licensed under
-[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+contributors, 2026, dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
 This English edition translates that original material while preserving its
 mathematical content, stable identifiers, and attribution.
 
@@ -960,6 +959,5 @@ for this unit and were not copied from a particular source.
 
 Packets `O017-U07-W01` and `O017-U07-PKT-W01` are synthetic local materials,
 not DOIs, publisher identities, or evidence of external works bearing those
-titles. Unit 7 adapts no external donor and copies no donor prose. CC BY-SA 4.0
-covers only the original O017 material, not external sources readers may use
+titles. Unit 7 adapts no external donor and copies no donor prose. The CC0 dedication covers only the original O017 material, not external sources readers may use
 for independent exercises.

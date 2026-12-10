@@ -782,8 +782,7 @@ appropriate unit.
 The synthetic excerpts, seven-stage protocol, graph organization, contract
 tables, exposition, proof reconstructions, examples, counterexamples,
 exercises, answer guidance, completion task, and rubric in this unit are
-original O017 material by the O017 contributors, 2026, licensed under
-[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+original O017 material by the O017 contributors, 2026, dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
 
 The theorem that the continuous image of a compact set is compact and the
 theorem that a closed subset of a compact space is compact are classical
@@ -797,6 +796,5 @@ unit.
 There are no excerpts or adaptations from *The Turing Way* or *Research
 Software Engineering with Python* in Unit 3. Those two frozen sources
 remain recorded in the O017 rights manifest for the units that actually
-adapt them, and remain subject to their respective licenses. The CC BY-SA 4.0
-license above applies to this unit's original material; it does not replace
+adapt them, and remain subject to their respective licenses. The CC0 dedication above applies to this unit's original material; it does not replace
 the rights in other sources that may later be cited or added.

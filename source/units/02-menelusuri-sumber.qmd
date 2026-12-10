@@ -444,8 +444,7 @@ otoritas sumber.
 
 Teks penghubung berbahasa Indonesia, kedua paket sumber sintetis, contoh
 matematika, pembuktian, latihan, panduan jawaban, dan rubrik unit ini merupakan
-materi asli O017 oleh kontributor O017, 2026, dan dilisensikan di bawah
-[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+materi asli O017 oleh kontributor O017, 2026, dan didedikasikan ke domain publik dengan [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
 
 Pembedaan DOI versi dan DOI konsep, pengelolaan versi, metadata hubungan
 berjenis, serta unsur sitasi objek riset diadaptasi dari *The Turing Way*
@@ -477,5 +476,5 @@ Perubahan telah dibuat pada semua materi yang diadaptasi. The Turing Way
 Community, keenam penulis *Research Software Engineering with Python*, dan
 penerbit atau afiliasi mereka **tidak mendukung, mengesahkan, atau mensponsori**
 adaptasi O017 ini. Setiap sumber beku tetap tunduk pada lisensinya sendiri;
-lisensi CC BY-SA 4.0 untuk materi asli O017 tidak dimaksudkan untuk mengganti
+dedikasi CC0 untuk materi asli O017 tidak dimaksudkan untuk mengganti
 lisensi sumber donor.

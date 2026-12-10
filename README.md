@@ -58,5 +58,5 @@ build di [BUILD.md](BUILD.md).
 
 ## Lisensi
 
-Teks buku tersedia menurut CC BY-SA 4.0, dengan atribusi donor CC BY 4.0 yang dipertahankan; perangkat lunak dan runtime
-menurut MIT atau Apache-2.0. Pemetaan per komponen ada di [LICENSES.md](LICENSES.md).
+Teks buku, kode, dan data asli didedikasikan ke domain publik dengan CC0 1.0; materi donor yang diadaptasi
+tetap CC BY 4.0 dengan atribusinya; runtime pihak ketiga menurut MIT atau Apache-2.0. Pemetaan per komponen ada di [LICENSES.md](LICENSES.md).

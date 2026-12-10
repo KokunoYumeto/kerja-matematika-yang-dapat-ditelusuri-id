@@ -33,10 +33,7 @@
     "offline_html_zip": "https://github.com/KokunoYumeto/kerja-matematika-yang-dapat-ditelusuri-id/releases/download/en-v2026.08.31/o017-d120-en-2026.08.31-reader-html.zip",
     "backend": "https://github.com/KokunoYumeto/kerja-matematika-yang-dapat-ditelusuri-id/tree/en-v2026.08.31/english/backend",
     "language_index": "https://github.com/KokunoYumeto/kerja-matematika-yang-dapat-ditelusuri-id/blob/en-v2026.08.31/english/backend/languages.json",
-    "english_additive_version_doi": "https://doi.org/10.5281/zenodo.22209140",
-    "concept_doi": "https://doi.org/10.5281/zenodo.22051866",
-    "indonesian_reader": "https://kokunoyumeto.github.io/kerja-matematika-yang-dapat-ditelusuri-id/",
-    "indonesian_version_doi": "https://doi.org/10.5281/zenodo.22073823"
+    "indonesian_reader": "https://kokunoyumeto.github.io/kerja-matematika-yang-dapat-ditelusuri-id/"
   },
   "equivalence": {
     "indonesian_version": "2026.08.24",

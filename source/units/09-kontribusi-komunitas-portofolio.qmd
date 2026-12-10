@@ -173,12 +173,11 @@ tersedia tertanam di bawah; tidak ada repositori atau pengelola nyata.
 - ID karya: **O017-U09-UP-W01**, *Lembar Induksi untuk Jumlah Ganjil*.
 - Versi: **O017-U09-UP-V1**, label **1.2-sintetis**.
 - Salinan: cuplikan lengkap pada unit ini.
-- Lisensi sumber: CC BY-SA 4.0, sebagai materi sintetis O017.
+- Lisensi sumber: dedikasi domain publik CC0 1.0, sebagai materi sintetis O017.
 - Lokator: Lemma 2, bukti baris L1–L5,
   [#o017-u09-upstream-snippet](#o017-u09-upstream-snippet).
 - Tujuan simulasi: **O017-U09-DEST-01**, kanal kelas yang hanya menerima satu
-  pesan teks paling banyak 150 kata dan patch pada cuplikan L3–L5 berlisensi
-  sama. Ini bukan
+  pesan teks paling banyak 150 kata dan patch pada cuplikan L3–L5 dengan ketentuan yang sama. Ini bukan
   layanan, akun, atau kanal eksternal.
 - Dalam konteks simulasi yang lengkap, V1 adalah satu-satunya versi terdaftar
   dan tidak ada laporan duplikat.
@@ -330,10 +329,8 @@ Empat objek hak harus dibedakan:
 3. **patch**: bentuk perubahan yang mungkin menjadi karya turunan;
 4. **artefak pendukung**: gambar, kode, data, atau kutipan, bila ada.
 
-Pada kasus sintetis ini, sumber dan kontribusi merupakan materi asli O017
-berlisensi CC BY-SA 4.0. Tidak ada donor atau artefak pihak ketiga. Atribusi
-paket harus tetap menyebut karya sintetis, versi V1, lokator L3–L5, dan lisensi
-yang sama. Status sintetis harus dipertahankan agar ID lokal tidak disalahpahami
+Pada kasus sintetis ini, sumber dan kontribusi merupakan materi asli O017 yang didedikasikan ke domain publik dengan CC0 1.0. Tidak ada donor atau artefak pihak ketiga. Atribusi
+paket harus tetap menyebut karya sintetis, versi V1, lokator L3–L5, dan dedikasi yang sama. Status sintetis harus dipertahankan agar ID lokal tidak disalahpahami
 sebagai proyek eksternal.
 
 Untuk target nyata, jangan menyimpulkan bahwa izin membaca sama dengan izin
@@ -355,7 +352,7 @@ Paket yang lengkap dapat tetap kecil. Gunakan manifes berikut.
 | Validasi | tabel sebelum/sesudah dan bukti induksi | V1 gagal, V2 lulus untuk alasan yang tepat |
 | Cakupan | hanya cuplikan Lemma 2 | hasil lain tidak dinyatakan telah diaudit |
 | Ketidakpastian | versi lain, duplikasi, dependensi, aturan tujuan | semua tetap eksplisit |
-| Hak | sumber dan kontribusi sintetis CC BY-SA 4.0 | tidak ada komponen tanpa dasar hak |
+| Hak | sumber dan kontribusi sintetis CC0 1.0 | tidak ada komponen tanpa dasar hak |
 | Pesan | satu draf ringkas | lokator, bukti, usulan, dan batas hadir |
 | Status | siap (prepared) untuk simulasi lokal; belum dikirim | tidak ada tanda transaksi eksternal |
 | Pembalikan | tahan, ganti, atau tarik menurut pemicu | sejarah lama dipertahankan |
@@ -777,8 +774,7 @@ Seluruh prosa berbahasa Indonesia, mesin status, gerbang kontribusi, kasus
 jumlah bilangan ganjil, reproducer, pembuktian perbaikan, patch konseptual,
 draf erratum dan pesan, manifes, jalur penarikan, arsitektur portofolio,
 latihan, panduan jawaban, capstone, dan rubrik pada unit ini merupakan materi
-asli O017 oleh kontributor O017, 2026, dan dilisensikan di bawah
-[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+asli O017 oleh kontributor O017, 2026, dan didedikasikan ke domain publik dengan [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
 
 Identitas jumlah $n$ bilangan ganjil pertama
 $\sum_{k=1}^{n}(2k-1)=n^2$ dan pembuktiannya dengan induksi merupakan
@@ -790,6 +786,5 @@ tertentu.
 Objek **O017-U09-UP-W01** dan semua versinya bersifat sintetis; ID tersebut
 bukan repositori, penerbit, atau proyek eksternal. Tidak ada donor eksternal,
 kutipan eksternal, kode, gambar, atau data pihak ketiga yang digunakan. Tidak
-ada komunikasi nyata yang dilakukan. Lisensi CC BY-SA 4.0 berlaku pada materi
-asli O017 ini dan tidak mengubah hak atas target lain yang mungkin digunakan
+ada komunikasi nyata yang dilakukan. Dedikasi CC0 berlaku pada materi asli O017 ini dan tidak mengubah hak atas target lain yang mungkin digunakan
 peserta pada pekerjaan mereka sendiri.

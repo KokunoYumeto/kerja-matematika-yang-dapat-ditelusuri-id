@@ -448,8 +448,7 @@ assess source authority.
 
 The Indonesian connective text translated here, both synthetic source packets,
 the mathematical examples, proofs, exercises, answer guidance, and rubric in
-this unit are original O017 material by O017 contributors, 2026, licensed under
-[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+this unit are original O017 material by O017 contributors, 2026, dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
 
 The distinction between version DOIs and concept DOIs, version management,
 typed relationship metadata, and research-object citation elements are adapted
@@ -485,6 +484,5 @@ copy its code, images, or exercises.
 Changes have been made to all adapted material. The Turing Way Community, the
 six authors of *Research Software Engineering with Python*, and their
 publishers or affiliations **do not endorse, approve, or sponsor** this O017
-adaptation. Each frozen source remains subject to its own licence; the
-CC BY-SA 4.0 licence for original O017 material is not intended to replace donor
+adaptation. Each frozen source remains subject to its own licence; the CC0 dedication of original O017 material is not intended to replace donor
 source licences.

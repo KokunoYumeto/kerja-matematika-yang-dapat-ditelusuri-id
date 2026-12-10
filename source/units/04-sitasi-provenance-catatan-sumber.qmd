@@ -700,8 +700,7 @@ memakainya.
 Prosa berbahasa Indonesia, model rantai klaim–penunjuk–versi, buku catatan dua
 lapis, tabel keputusan, paket integral dan norma matriks, contoh tandingan,
 pembuktian, latihan, panduan jawaban, tugas penyelesaian, serta rubrik pada unit
-ini merupakan materi asli O017 oleh kontributor O017, 2026, dan dilisensikan di
-bawah [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+ini merupakan materi asli O017 oleh kontributor O017, 2026, dan didedikasikan ke domain publik dengan [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
 
 Konsep umum tentang metadata sitasi, pengidentifikasi karya dan versi, serta
 hubungan versi ditinjau dan diadaptasi secara terbatas dari *The Turing Way*
@@ -737,5 +736,4 @@ mendukung, mengesahkan, atau mensponsori** O017.
 Fakta kalkulus mengenai integral $x^{\alpha-1}$ dan submultiplikativitas norma
 operator adalah hasil matematika standar. O017 tidak mengklaim penemuan hasil
 tersebut; redaksi pembuktian dan fungsi pedagogisnya asli untuk unit ini.
-Sumber beku tetap tunduk pada haknya sendiri. Lisensi CC BY-SA 4.0 untuk materi
-asli O017 tidak mengganti atau melisensikan ulang komponen donor.
+Sumber beku tetap tunduk pada haknya sendiri. Dedikasi CC0 untuk materi asli O017 tidak mengganti atau melisensikan ulang komponen donor.

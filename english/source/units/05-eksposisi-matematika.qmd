@@ -693,10 +693,8 @@ notation dictionary, presentation of the lemma and theorem on the infinitude
 of primes, proofs, example $31$, counterexample $30031$, geometric-sum model,
 synthetic polynomial packet, exercises, answer guidance, completion task,
 and rubric in this unit are original O017 material by the O017 contributors,
-2026, licensed under
-[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-This English edition translates that original material and retains the same
-license, identifiers, mathematical content, and component credits.
+2026, dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+This English edition translates that original material and retains the same dedication, identifiers, mathematical content, and component credits.
 
 The theorem on the infinitude of primes, the existence lemma for prime
 divisors, the geometric-sum identity, and the theorem on the existence of a
@@ -728,5 +726,4 @@ not credited for material that is not used here.
 
 The Turing Way Community, other donor authors, publishers, and their
 affiliations **do not endorse, approve, or sponsor** O017. Each frozen source
-remains subject to its own license. The CC BY-SA 4.0 license for original
-O017 material does not replace or relicense donor components.
+remains subject to its own license. The CC0 dedication of original O017 material does not replace or relicense donor components.

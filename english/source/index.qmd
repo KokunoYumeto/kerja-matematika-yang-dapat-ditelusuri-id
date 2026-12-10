@@ -26,8 +26,7 @@ can be traced and examined.
 - **Production:** OpenAI Codex gpt-5.6-sol, Ultra, acting on the human creator's
   instructions. **KokunoYumeto** is the public human creator and rights-holder
   identity for protectable original material. No human peer review is claimed.
-- **Rights:** original expression CC BY-SA 4.0; methodological donor content
-  CC BY 4.0; software, runtime, and fonts retain their component licenses.
+- **Rights:** original expression and original software CC0 1.0 (public domain); methodological donor content CC BY 4.0; third-party runtime and fonts retain their component licenses.
   [LICENSES.md](LICENSES.md), [ENGLISH_EDITION_RIGHTS.md](ENGLISH_EDITION_RIGHTS.md),
   and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) give the controlling map.
 :::

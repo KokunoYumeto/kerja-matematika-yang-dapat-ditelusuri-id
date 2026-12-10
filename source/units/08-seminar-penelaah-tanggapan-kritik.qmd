@@ -947,9 +947,7 @@ yang benar-benar berwenang.
 Seluruh prosa berbahasa Indonesia, skema catatan seminar, taksonomi entri,
 kontrak komentar, templat laporan, gerbang rekomendasi, matriks respons,
 paket sintetis, kasus kerja, latihan, panduan jawaban, tugas penyelesaian, dan
-rubrik pada unit ini merupakan materi asli O017 oleh kontributor O017, 2026,
-dan dilisensikan di bawah
-[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+rubrik pada unit ini merupakan materi asli O017 oleh kontributor O017, 2026, dan didedikasikan ke domain publik dengan [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
 
 Teorema Nilai Antara, fakta keberadaan titik tetap bagi fungsi kontinu dari
 $[0,1]$ ke dirinya, contoh peta identitas, dan teorema bahwa limit seragam
@@ -962,6 +960,5 @@ Semua objek berawalan **O017-U08-TALK**, **O017-U08-MS**, dan
 **O017-U08-PKT** bersifat sintetis dan hanya ada sebagai bahan lokal unit ini.
 ID tersebut bukan DOI, identitas penerbit, atau bukti keberadaan karya
 eksternal. Tidak ada donor eksternal yang diadaptasi, tidak ada kutipan sumber
-eksternal, dan tidak ada komunikasi nyata yang dikirim. Lisensi CC BY-SA 4.0
-berlaku pada materi asli O017 ini; ia tidak mengubah hak atas karya lain yang
+eksternal, dan tidak ada komunikasi nyata yang dikirim. Dedikasi CC0 berlaku pada materi asli O017 ini; ia tidak mengubah hak atas karya lain yang
 mungkin kelak diperiksa pembaca.

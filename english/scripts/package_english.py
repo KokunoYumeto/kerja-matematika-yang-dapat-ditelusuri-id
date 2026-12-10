@@ -1,6 +1,6 @@
 """Seal and verify the complete English O017/D120 public release, without network access.
 
-MIT; copyright 2026 KokunoYumeto. This script never publishes or reads credentials.
+CC0 1.0; dedicated to the public domain. This script never publishes or reads credentials.
 Use --check-inputs before packaging, --verify afterward, or --verify-archive ZIP.
 """
 from __future__ import annotations

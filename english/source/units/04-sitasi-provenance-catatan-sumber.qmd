@@ -736,9 +736,7 @@ while later units teach the products that use them.
 The original Indonesian prose, claim–locator–version chain model, two-layer
 notebook, decision tables, integral and matrix-norm packets, counterexamples,
 proofs, exercises, answer guidance, completion task, and rubric in this unit
-are original O017 material by the O017 contributors, 2026, licensed under
-[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). This English
-translation retains that attribution and license.
+are original O017 material by the O017 contributors, 2026, dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). This English translation retains that attribution and dedication.
 
 General concepts of citation metadata, work and version identifiers, and
 version relationships were reviewed and adapted in a bounded way from
@@ -778,5 +776,4 @@ The calculus facts about the integral of $x^{\alpha-1}$ and the
 submultiplicativity of the operator norm are standard mathematical results.
 O017 does not claim to have discovered them; the proofs' wording and
 pedagogical roles are original to this unit. Frozen sources remain subject
-to their own rights. The CC BY-SA 4.0 license for original O017 material does
-not replace or relicense donor components.
+to their own rights. The CC0 dedication of original O017 material does not replace or relicense donor components.

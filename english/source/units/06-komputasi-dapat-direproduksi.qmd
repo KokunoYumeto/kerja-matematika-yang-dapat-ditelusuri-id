@@ -755,9 +755,8 @@ The original Indonesian prose, claim ladder, evidential-status tables,
 package contracts, Cassini mathematical case, inductive proof, prime-generating
 polynomial case, falsification matrix, exercises, answer guidance, completion
 task, and rubric in this unit are original O017 material by O017
-contributors, 2026, licensed under
-[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). This English
-edition translates that original O017 material and retains the same license.
+contributors, 2026, dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). This English
+edition translates that original O017 material and retains the same dedication.
 No donor quotations, images, screenshots, exercises, or prose were copied.
 
 General principles concerning definitions of reproducibility, research
@@ -789,9 +788,7 @@ That donor prose is licensed under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). No donor code,
 external activities, or examples were copied.
 
-[`u06_recurrence_witness.py`](../code/u06_recurrence_witness.py) is original
-O017 code and remains under the MIT license in accordance with the package's
-component policy. [`u06-expected-output.txt`](../code/u06-expected-output.txt)
+[`u06_recurrence_witness.py`](../code/u06_recurrence_witness.py) is original O017 code and is dedicated to the public domain under CC0 1.0 in accordance with the package's component policy. [`u06-expected-output.txt`](../code/u06-expected-output.txt)
 is factual machine-output data dedicated under CC0 in accordance with the
 component policy.
 
@@ -799,8 +796,7 @@ component policy.
 \Needspace{3\baselineskip}
 ```
 
-The unit prose's CC BY-SA 4.0 license does not relicense
-either component. Importing the Python standard library does not copy donor
+Importing the Python standard library does not copy donor
 code into the package.
 
 The Fibonacci sequence, Cassini's identity, mathematical induction, and the

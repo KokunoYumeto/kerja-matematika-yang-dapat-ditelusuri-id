@@ -767,8 +767,7 @@ unit yang tepat.
 Petikan sintetis, protokol tujuh tahap, susunan graf, tabel kontrak, eksposisi,
 rekonstruksi pembuktian, contoh, contoh tandingan, latihan, panduan jawaban,
 tugas penyelesaian, dan rubrik pada unit ini merupakan materi asli O017 oleh
-kontributor O017, 2026, dan dilisensikan di bawah
-[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+kontributor O017, 2026, dan didedikasikan ke domain publik dengan [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
 
 Teorema bahwa citra kontinu dari himpunan kompak bersifat kompak dan teorema
 bahwa subhimpunan tertutup dari ruang kompak bersifat kompak adalah hasil
@@ -781,6 +780,5 @@ redaksi dan fungsi pedagogis asli unit ini.
 Tidak ada petikan atau adaptasi dari *The Turing Way* maupun *Research Software
 Engineering with Python* dalam Unit 3. Kedua sumber beku itu tetap tercatat
 dalam manifes hak O017 untuk unit-unit yang benar-benar mengadaptasinya dan
-tetap tunduk pada lisensinya masing-masing. Lisensi CC BY-SA 4.0 di atas berlaku
-untuk materi asli unit ini; ia tidak mengganti hak atas sumber lain yang kelak
+tetap tunduk pada lisensinya masing-masing. Dedikasi CC0 di atas berlaku untuk materi asli unit ini; ia tidak mengganti hak atas sumber lain yang kelak
 disitasi atau ditambahkan.

@@ -1,7 +1,7 @@
 # Traceable Mathematical Work
 
 Complete English-access edition of the original O017 / D120 course, version
-`en2026.08.31`. Public creator and licensor: **KokunoYumeto**. Produced with
+`en2026.08.31`. Publisher: **KokunoYumeto**. Produced with
 **OpenAI Codex gpt-5.6-sol, Ultra** at the human creator's instruction.
 
 The course covers reading mathematical arguments, tracing sources,
@@ -20,16 +20,11 @@ translation of the already-English Turing Way and PyRSE donor books.
 - [English downloads](https://github.com/KokunoYumeto/kerja-matematika-yang-dapat-ditelusuri-id/releases/tag/en-v2026.08.31)
 - [Editable English source](https://github.com/KokunoYumeto/kerja-matematika-yang-dapat-ditelusuri-id/tree/main/english)
   and [frozen source](https://github.com/KokunoYumeto/kerja-matematika-yang-dapat-ditelusuri-id/tree/en-v2026.08.31/english)
-- [English-additive version DOI: 10.5281/zenodo.22209140](https://doi.org/10.5281/zenodo.22209140)
-- [Shared preservation concept: 10.5281/zenodo.22051866](https://doi.org/10.5281/zenodo.22051866)
 - [Unchanged Indonesian reader](https://kokunoyumeto.github.io/kerja-matematika-yang-dapat-ditelusuri-id/)
-  and [Indonesian version DOI: 10.5281/zenodo.22073823](https://doi.org/10.5281/zenodo.22073823)
 
 These are the prepared release addresses. Availability and exact public-byte
 identity are established by the separate publication receipts, not by the
-presence of a URL here. The English-additive DOI preserves the inherited
-Indonesian files alongside the new English assets. The concept DOI identifies
-the lineage, not a particular language version.
+presence of a URL here.
 
 ## What to download
 
@@ -77,10 +72,9 @@ participation. All calibration people and events remain synthetic;
 `credit_eligible` and `transmission_performed` remain false. The teaching
 validator is not a complete authentic learner-submission assessment system.
 
-Original expressive course and translation material is CC BY-SA 4.0;
-bounded methodological donor content remains CC BY 4.0. Original software and
-configuration are MIT; factual identifiers and measurements are CC0 where
-possible. Runtime and embedded fonts retain their separate component terms.
+Original course and translation material, software, configuration,
+identifiers and measurements are dedicated to the public domain under CC0 1.0;
+bounded methodological donor content remains CC BY 4.0 with its attribution. Runtime and embedded fonts retain their separate component terms.
 Read `ENGLISH_EDITION_RIGHTS.md`, `LICENSES.md`, `THIRD_PARTY_NOTICES.md`, and
 `licenses/`; there is no blanket license over all bundled bytes.
 

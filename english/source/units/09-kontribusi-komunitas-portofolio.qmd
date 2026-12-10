@@ -176,12 +176,11 @@ embedded below; there is no real repository or maintainer.
 - Work ID: **O017-U09-UP-W01**, *An Induction Worksheet for Odd-Number Sums*.
 - Version: **O017-U09-UP-V1**, label **1.2-sintetis** (synthetic).
 - Copy: the complete excerpt in this unit.
-- Source license: CC BY-SA 4.0, as synthetic O017 material.
+- Source license: CC0 1.0 public-domain dedication, as synthetic O017 material.
 - Locator: Lemma 2, proof lines L1–L5,
   [#o017-u09-upstream-snippet](#o017-u09-upstream-snippet).
 - Simulated destination: **O017-U09-DEST-01**, a classroom channel accepting
-  only one text message of at most 150 words and a patch to excerpt L3–L5
-  under the same license. This is not an external service, account, or
+  only one text message of at most 150 words and a patch to excerpt L3–L5 under the same terms. This is not an external service, account, or
   channel.
 - In the complete simulated context, V1 is the only registered version and
   there are no duplicate reports.
@@ -335,10 +334,9 @@ Four objects of rights must be distinguished:
 3. **patch**: the form of the change, which may be a derivative work;
 4. **supporting artifacts**: images, code, data, or quotations, if any.
 
-In this synthetic case, the source and contribution are original O017
-material licensed under CC BY-SA 4.0. There are no third-party donors or
+In this synthetic case, the source and contribution are original O017 material dedicated to the public domain under CC0 1.0. There are no third-party donors or
 artifacts. Package attribution must continue to identify the synthetic work,
-version V1, locator L3–L5, and the same license. Synthetic status must be
+version V1, locator L3–L5, and the same dedication. Synthetic status must be
 preserved so that a local ID is not mistaken for an external project.
 
 For a real target, do not infer that permission to read is permission to
@@ -360,7 +358,7 @@ A complete package can remain small. Use the following manifest.
 | Validation | before/after table and induction proof | V1 fails and V2 passes for the right reasons |
 | Scope | the Lemma 2 excerpt only | other results are not claimed to have been audited |
 | Uncertainty | other versions, duplicates, dependencies, destination rules | all remain explicit |
-| Rights | synthetic source and contribution under CC BY-SA 4.0 | no component lacks a rights basis |
+| Rights | synthetic source and contribution under CC0 1.0 | no component lacks a rights basis |
 | Message | one concise draft | locator, evidence, proposal, and boundaries are present |
 | Status | prepared for the local simulation; not submitted | there is no external transaction record |
 | Reversion | hold, supersede, or withdraw according to the trigger | the earlier history is preserved |
@@ -788,11 +786,9 @@ All Indonesian-language prose in the source unit, its state machine,
 contribution gates, odd-number sum case, reproducer, repair proof, conceptual
 patch, erratum and message drafts, manifests, withdrawal routes, portfolio
 architecture, exercises, answer guidance, capstone, and rubric are original
-O017 material by the O017 contributors, 2026, licensed under
-[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+O017 material by the O017 contributors, 2026, dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
 This English version translates that original material for *Traceable
-Mathematical Work*, preserves its identifiers and mathematical content, and
-remains under the same license.
+Mathematical Work*, preserves its identifiers and mathematical content, and remains under the same dedication.
 
 The identity for the sum of the first $n$ odd numbers,
 $\sum_{k=1}^{n}(2k-1)=n^2$, and its induction proof are classical elementary
@@ -804,6 +800,5 @@ and were not copied from a particular source.
 The object **O017-U09-UP-W01** and all its versions are synthetic; the ID
 does not identify an external repository, publisher, or project. No external
 donor, external quotation, third-party code, image, or data is used. No real
-communication is performed by this unit. CC BY-SA 4.0 applies to this
-original O017 material and does not alter rights in other targets that
+communication is performed by this unit. The CC0 dedication applies to this original O017 material and does not alter rights in other targets that
 participants may use in their own work.

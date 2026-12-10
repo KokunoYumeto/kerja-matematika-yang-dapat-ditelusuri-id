@@ -209,16 +209,16 @@ COMMON_RECORDS = (
     record(
         "rights",
         "O017-RIGHTS-ORIGINAL-TEXT",
-        license="CC BY-SA 4.0",
-        license_url="https://creativecommons.org/licenses/by-sa/4.0/",
+        license="CC0 1.0",
+        license_url="https://creativecommons.org/publicdomain/zero/1.0/",
         licensor="KokunoYumeto",
         copyright_year=2026,
     ),
     record(
         "rights",
         "O017-RIGHTS-ORIGINAL-CODE",
-        license="MIT",
-        license_url="https://opensource.org/license/mit/",
+        license="CC0 1.0",
+        license_url="https://creativecommons.org/publicdomain/zero/1.0/",
         licensor="KokunoYumeto",
         copyright_year=2026,
     ),
@@ -1187,7 +1187,7 @@ UNIT2 = UnitSpec(
     qa_filename="UNIT_02_QA.json",
     visual_qa_filename="UNIT_02_VISUAL_QA.json",
     visual_qa_script_filename="visual_qa_unit.cjs",
-    expected_source_sha256="7da45e3e3fb2c9c25e7dd10bdb5eb108846c1443dd3f3e66418e0c07bdb94d9a",
+    expected_source_sha256="607f721f42adbdafa3d04828f5d7f24dcd853f15e71490dcc7a43f4d774ab36d",
     expected_id_type_sha256="daeedc50cd916ceb97147e130a823c71896cf89727887e96269b625e87c444b4",
     expected_relation_map_sha256="7b4b1d453fc24a598c0f4a4a11ec9be28d5831aef623673db79d473d8295201e",
 )
@@ -1597,7 +1597,7 @@ UNIT3 = UnitSpec(
     qa_filename="UNIT_03_QA.json",
     visual_qa_filename="UNIT_03_VISUAL_QA.json",
     visual_qa_script_filename="visual_qa_unit.cjs",
-    expected_source_sha256="b4e3ed7fac5d9a18c1c90df6a0da1cc5d7f9c309c2fe701ab6996e902793e1bf",
+    expected_source_sha256="a0b511e3f5b9792ebd87ceb005c16d0d2cb0662877f012b1c0a4ff9054e8c368",
     expected_id_type_sha256="fb02c932290c89de347861df63f2a7bdd5aec326fdda1d8ce3de04235e772caf",
     expected_relation_map_sha256="e28010a1c7bb1240c5bc029be2e646c1625d827a32d07bec2b0c81c221cb3a78",
 )
@@ -1943,7 +1943,7 @@ UNIT4 = UnitSpec(
     qa_filename="UNIT_04_QA.json",
     visual_qa_filename="UNIT_04_VISUAL_QA.json",
     visual_qa_script_filename="visual_qa_unit.cjs",
-    expected_source_sha256="47547d4d18db7d3719b14ce3914a017d5ef741f01fc31f928365fe1cb0f1fcbb",
+    expected_source_sha256="9b0e537c6c55328646b527bc53ee4af4174386ce740e5817b736a42c4fc36b30",
     expected_id_type_sha256="6cc475fb13460ac6d8e9525f10b8ae31cedca0987b538e663c2bfc4ec657ba0b",
     expected_relation_map_sha256="caa0bfcf2b985b5db5a52b9f9d566140d36d841b80783c5594b0cd74b8e840da",
 )
@@ -2356,7 +2356,7 @@ UNIT5 = UnitSpec(
     qa_filename="UNIT_05_QA.json",
     visual_qa_filename="UNIT_05_VISUAL_QA.json",
     visual_qa_script_filename="visual_qa_unit.cjs",
-    expected_source_sha256="ef5779b009bf1fe32b66af53ea64a89fd7eb51a240f7288bc4328c64d16a7006",
+    expected_source_sha256="2408262472be884ad7b388e82a6dedd041d21945633ba4aa1998eca4824112c7",
     expected_id_type_sha256="d0a9a78882a5d52def3300ff23f35ac38521eb33e5c1416f0d3d0e96f49a238b",
     expected_relation_map_sha256="a334d77011f53bce4d40fb9af47d3e519da0143cb4bf994bb39257777dbfa615",
 )
@@ -2695,7 +2695,7 @@ UNIT6 = UnitSpec(
     qa_filename="UNIT_06_QA.json",
     visual_qa_filename="UNIT_06_VISUAL_QA.json",
     visual_qa_script_filename="visual_qa_unit.cjs",
-    expected_source_sha256="56715993b49ffb98cab9b4bf4a5bff85be040f1a85ba2484b83e536f81c09f0e",
+    expected_source_sha256="0d5795fe6cefad3a8cf78deba8f32017ec04ad13a822061942e3380c0e710b2c",
     expected_id_type_sha256="06a17d81da9a5fbdebb745515f5d115709e111eb3915ec1cd8d213c1ca84ddf1",
     expected_relation_map_sha256="375b0a8fd6578b6940702aa3181acf735af479dc8a2e1920991aaea9b04de5e5",
 )
@@ -3021,7 +3021,7 @@ UNIT7 = UnitSpec(
     qa_filename="UNIT_07_QA.json",
     visual_qa_filename="UNIT_07_VISUAL_QA.json",
     visual_qa_script_filename="visual_qa_unit.cjs",
-    expected_source_sha256="dac211708a859a8bf93f800395ff252caa4554c30c0f3994356ab98fa6a24c91",
+    expected_source_sha256="80bb63d35fcaf91125e710a3856ee82279ef3816d8526caac994d1670a25cbe3",
     expected_id_type_sha256="2f7cc7f9ce52f27bc5ce8bfb62d84aea25004a4f987417c3c563f97d93c51c11",
     expected_relation_map_sha256="64e5d5510d9db6e9889b59924ee7814b5ca801e8f28d8a5f549a12274ceb31c6",
 )
@@ -3316,7 +3316,7 @@ UNIT8 = UnitSpec(
     qa_filename="UNIT_08_QA.json",
     visual_qa_filename="UNIT_08_VISUAL_QA.json",
     visual_qa_script_filename="visual_qa_unit.cjs",
-    expected_source_sha256="6c11eeede678ffd006924d0b751ef14efa033504f411707446fbbe3fc890b84a",
+    expected_source_sha256="22456f4ed651637507dcd0a7c8aa9ead5fe9c28c317bb55974c62ccbf9b195c9",
     expected_id_type_sha256="65505dd9b19894fc1530da8ae5438a4e97631b7ff0f8c63c74848d283950ffbe",
     expected_relation_map_sha256="e5fab3f8cf5cd4614b9d584d96849f68f6968a90c11a0e3bf3c3c6dd29b07e2e",
 )
@@ -3429,7 +3429,7 @@ def unit9_records(hashes: Mapping[str, str]) -> tuple[dict[str, Any], ...]:
         record("artifact", "O017-U09-ROLLBACK001", unit="O017-U09", html_fragment="o017-u09-rollback-withdrawal", status="local-recovery-protocol"),
         record("artifact", "O017-U09-PORTMAP001", unit="O017-U09", html_fragment="o017-u09-u01-u08-evidence-map", status="course-evidence-map"),
         record("artifact", "O017-U09-CAPSTONE001", unit="O017-U09", html_fragment="o017-u09-capstone", status="local-capstone-specification"),
-        record("rights", "O017-U09-RIGHTS001", unit="O017-U09", html_fragment="o017-u09-provenance", license="CC BY-SA 4.0", license_url="https://creativecommons.org/licenses/by-sa/4.0/", scope="original synthetic Unit 9 text and components"),
+        record("rights", "O017-U09-RIGHTS001", unit="O017-U09", html_fragment="o017-u09-provenance", license="CC0 1.0", license_url="https://creativecommons.org/publicdomain/zero/1.0/", scope="original synthetic Unit 9 text and components"),
         record("qa_event", "O017-U09-NOCONTACT001", unit="O017-U09", html_fragment="o017-u09-worked-state-ledger", status="no-contact-no-submission-no-publication"),
         *tuple(record("qa_event", f"O017-U09-STATE-{identifier}", unit="O017-U09", html_fragment="o017-u09-seven-states", event_kind="lifecycle-state-definition", value=value) for identifier, value in (("DRAFT", "draft"), ("PREPARED", "prepared"), ("SUBMITTED", "submitted"), ("ACKNOWLEDGED", "acknowledged"), ("ACCEPTED", "accepted"), ("MERGED", "merged"), ("PUBLISHED", "published"))),
         record("qa_event", "O017-U09-EVT001", unit="O017-U09", html_fragment="o017-u09-worked-state-ledger", status="draft", local_alias="EVT-01", external=False),
@@ -3575,7 +3575,7 @@ UNIT9 = UnitSpec(
     qa_filename="UNIT_09_QA.json",
     visual_qa_filename="UNIT_09_VISUAL_QA.json",
     visual_qa_script_filename="visual_qa_unit.cjs",
-    expected_source_sha256="ad914ff7c17775ca3a9d0724d07b35157fdb47237dc1749363ff152b32cd554e",
+    expected_source_sha256="9fd59b7941d2b36a12f9b51d2ccaf59e400fbd04d2733edf8efbdcd4af6712e7",
     expected_id_type_sha256="922cf333c7e18116cd3de44b49c206db3dd28a17a521c9951027388d11d7f95e",
     expected_relation_map_sha256="481a066391cefe3eaea491b1232cd0f029d63f5d8e00db1c5cb97845928c36b7",
 )
