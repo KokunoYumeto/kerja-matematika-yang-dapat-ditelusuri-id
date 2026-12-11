@@ -16,8 +16,8 @@ translation of the already-English Turing Way and PyRSE donor books.
 ## Access and identity
 
 - [English semantic HTML reader](https://kokunoyumeto.github.io/kerja-matematika-yang-dapat-ditelusuri-id/en/)
-- [English PDF](https://github.com/KokunoYumeto/kerja-matematika-yang-dapat-ditelusuri-id/releases/download/en-v2026.08.31/traceable-mathematical-work-en-2026.08.31.pdf)
-- [English downloads](https://github.com/KokunoYumeto/kerja-matematika-yang-dapat-ditelusuri-id/releases/tag/en-v2026.08.31)
+- [English PDF](https://github.com/KokunoYumeto/kerja-matematika-yang-dapat-ditelusuri-id/releases/download/en-v2026.12.11/traceable-mathematical-work-en-2026.08.31.pdf)
+- [English downloads](https://github.com/KokunoYumeto/kerja-matematika-yang-dapat-ditelusuri-id/releases/tag/en-v2026.12.11)
 - [Editable English source](https://github.com/KokunoYumeto/kerja-matematika-yang-dapat-ditelusuri-id/tree/main/english)
   and [frozen source](https://github.com/KokunoYumeto/kerja-matematika-yang-dapat-ditelusuri-id/tree/en-v2026.08.31/english)
 - [Unchanged Indonesian reader](https://kokunoyumeto.github.io/kerja-matematika-yang-dapat-ditelusuri-id/)

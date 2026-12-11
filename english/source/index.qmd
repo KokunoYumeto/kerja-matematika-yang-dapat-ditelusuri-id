@@ -17,7 +17,7 @@ can be traced and examined.
 - **Scope:** the complete original nine-unit O017 / D120 course, with its
   delivery and assessment package, self-study guidance, and English backend.
 - **English HTML reader:** [open the reader](https://kokunoyumeto.github.io/kerja-matematika-yang-dapat-ditelusuri-id/en/).
-- **English PDF and downloadable packages:** [open the English release](https://github.com/KokunoYumeto/kerja-matematika-yang-dapat-ditelusuri-id/releases/tag/en-v2026.08.31).
+- **English PDF and downloadable packages:** [open the English release](https://github.com/KokunoYumeto/kerja-matematika-yang-dapat-ditelusuri-id/releases/tag/en-v2026.12.11).
 - **English editable source:** [open the English source tree](https://github.com/KokunoYumeto/kerja-matematika-yang-dapat-ditelusuri-id/tree/main/english).
 - **Indonesian edition preserved unchanged:** [HTML reader](https://kokunoyumeto.github.io/kerja-matematika-yang-dapat-ditelusuri-id/).
 - **PDF accessibility boundary:** the PDF is a print-oriented, untagged

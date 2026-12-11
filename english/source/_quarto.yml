@@ -38,7 +38,7 @@ website:
       - href: wrapper/index.qmd
         text: "Teaching and assessment"
     tools:
-      - href: https://github.com/KokunoYumeto/kerja-matematika-yang-dapat-ditelusuri-id/releases/download/en-v2026.08.31/traceable-mathematical-work-en-2026.08.31.pdf
+      - href: https://github.com/KokunoYumeto/kerja-matematika-yang-dapat-ditelusuri-id/releases/download/en-v2026.12.11/traceable-mathematical-work-en-2026.08.31.pdf
         icon: file-pdf
         text: "English PDF"
       - href: https://github.com/KokunoYumeto/kerja-matematika-yang-dapat-ditelusuri-id/tree/main/english

@@ -45,7 +45,7 @@ website:
       - href: wrapper/index.qmd
         text: "Penyampaian"
     tools:
-      - href: https://github.com/KokunoYumeto/kerja-matematika-yang-dapat-ditelusuri-id/releases/download/v2026.08.24/kerja-matematika-yang-dapat-ditelusuri-id-2026.08.24.pdf
+      - href: https://github.com/KokunoYumeto/kerja-matematika-yang-dapat-ditelusuri-id/releases/download/v2026.12.11/kerja-matematika-yang-dapat-ditelusuri-id-2026.08.24.pdf
         icon: file-pdf
         text: "Unduh PDF"
       - href: https://github.com/KokunoYumeto/kerja-matematika-yang-dapat-ditelusuri-id
@@ -54,7 +54,7 @@ website:
       - href: https://kokunoyumeto.github.io/kerja-matematika-yang-dapat-ditelusuri-id/
         icon: globe
         text: "Pembaca HTML"
-      - href: https://github.com/KokunoYumeto/kerja-matematika-yang-dapat-ditelusuri-id/releases/tag/v2026.08.24
+      - href: https://github.com/KokunoYumeto/kerja-matematika-yang-dapat-ditelusuri-id/releases/tag/v2026.12.11
         icon: archive
         text: "Rilis edisi"
 

@@ -7,7 +7,7 @@ pembaca HTML semantik, PDF, dan backend semantik; edisi bahasa Inggris *Traceabl
 `english/`.
 
 [Baca daring](https://kokunoyumeto.github.io/kerja-matematika-yang-dapat-ditelusuri-id/) ·
-[Unduh PDF](https://github.com/KokunoYumeto/kerja-matematika-yang-dapat-ditelusuri-id/releases/download/v2026.08.24/kerja-matematika-yang-dapat-ditelusuri-id-2026.08.24.pdf) ·
+[Unduh PDF](https://github.com/KokunoYumeto/kerja-matematika-yang-dapat-ditelusuri-id/releases/download/v2026.12.11/kerja-matematika-yang-dapat-ditelusuri-id-2026.08.24.pdf) ·
 [English reader](https://kokunoyumeto.github.io/kerja-matematika-yang-dapat-ditelusuri-id/en/)
 
 ## Cara pembuatan
@@ -40,10 +40,11 @@ komputasi matematika yang dapat direproduksi.
 8. Komentar penelaah, tanggapan penulis, revisi matematis minimal, dan rekomendasi.
 9. Kontribusi komunitas yang terbatas dan penutupan portofolio unit 1–8.
 
-Rilis: [v2026.08.24](https://github.com/KokunoYumeto/kerja-matematika-yang-dapat-ditelusuri-id/releases/tag/v2026.08.24)
+Rilis: [v2026.12.11](https://github.com/KokunoYumeto/kerja-matematika-yang-dapat-ditelusuri-id/releases/tag/v2026.12.11)
 (PDF, arsip pembaca HTML luring, arsip sumber, backend, dan bukti) dan
-[en-v2026.08.31](https://github.com/KokunoYumeto/kerja-matematika-yang-dapat-ditelusuri-id/releases/tag/en-v2026.08.31)
-(edisi bahasa Inggris). Di repositori: kontrol di `controls/`, sumber pembaca di `source/`, backend di `backend/`,
+[en-v2026.12.11](https://github.com/KokunoYumeto/kerja-matematika-yang-dapat-ditelusuri-id/releases/tag/en-v2026.12.11)
+(edisi bahasa Inggris). Rilis terdahulu, termasuk [v2026.08.24](https://github.com/KokunoYumeto/kerja-matematika-yang-dapat-ditelusuri-id/releases/tag/v2026.08.24) dan
+[en-v2026.08.31](https://github.com/KokunoYumeto/kerja-matematika-yang-dapat-ditelusuri-id/releases/tag/en-v2026.08.31), tetap tersedia di [halaman rilis](https://github.com/KokunoYumeto/kerja-matematika-yang-dapat-ditelusuri-id/releases). Di repositori: kontrol di `controls/`, sumber pembaca di `source/`, backend di `backend/`,
 keluaran terbangun di `build/`, bukti pemeriksaan di `qa/`, sumber edisi bahasa Inggris di `english/`, dan petunjuk
 build di [BUILD.md](BUILD.md).
 
