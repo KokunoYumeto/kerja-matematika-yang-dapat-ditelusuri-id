@@ -170,42 +170,42 @@
       "sha256": "0d149ca6565236a18448a262493ee21d96d4010a4c8750a6a09bcf3de488d688"
     },
     {
-      "bytes": 24219,
+      "bytes": 24225,
       "path": "source/units/02-menelusuri-sumber.qmd",
       "sha256": "607f721f42adbdafa3d04828f5d7f24dcd853f15e71490dcc7a43f4d774ab36d"
     },
     {
-      "bytes": 36624,
+      "bytes": 36630,
       "path": "source/units/03-merekonstruksi-pembuktian.qmd",
       "sha256": "a0b511e3f5b9792ebd87ceb005c16d0d2cb0662877f012b1c0a4ff9054e8c368"
     },
     {
-      "bytes": 38589,
+      "bytes": 38595,
       "path": "source/units/04-sitasi-provenance-catatan-sumber.qmd",
       "sha256": "9b0e537c6c55328646b527bc53ee4af4174386ce740e5817b736a42c4fc36b30"
     },
     {
-      "bytes": 37364,
+      "bytes": 37370,
       "path": "source/units/05-eksposisi-matematika.qmd",
       "sha256": "2408262472be884ad7b388e82a6dedd041d21945633ba4aa1998eca4824112c7"
     },
     {
-      "bytes": 43409,
+      "bytes": 43347,
       "path": "source/units/06-komputasi-dapat-direproduksi.qmd",
       "sha256": "0d5795fe6cefad3a8cf78deba8f32017ec04ad13a822061942e3380c0e710b2c"
     },
     {
-      "bytes": 52178,
+      "bytes": 52184,
       "path": "source/units/07-errata-koreksi-batas-kepastian.qmd",
       "sha256": "80bb63d35fcaf91125e710a3856ee82279ef3816d8526caac994d1670a25cbe3"
     },
     {
-      "bytes": 49752,
+      "bytes": 49758,
       "path": "source/units/08-seminar-penelaah-tanggapan-kritik.qmd",
       "sha256": "22456f4ed651637507dcd0a7c8aa9ead5fe9c28c317bb55974c62ccbf9b195c9"
     },
     {
-      "bytes": 44755,
+      "bytes": 44811,
       "path": "source/units/09-kontribusi-komunitas-portofolio.qmd",
       "sha256": "9fd59b7941d2b36a12f9b51d2ccaf59e400fbd04d2733edf8efbdcd4af6712e7"
     },
